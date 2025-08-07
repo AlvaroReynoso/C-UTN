@@ -1,0 +1,8 @@
+NET STANDAR: Si funciona en net Standar anda en todos basicamente
+
+PATRON DE DISEÑO : (Automapper) 
+DTO: Data transfer object
+Impelementar patron de diseño
+
+
+Request: Porque tantas request

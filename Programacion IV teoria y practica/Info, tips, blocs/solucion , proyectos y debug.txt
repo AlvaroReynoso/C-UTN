@@ -1,0 +1,4 @@
+Solucion: incluye varios proyectos, una API puede tener un proyecto EXE y otros que son las librerias
+
+que es debug: al ejecutar puede fallar ,entonces muestran los errores, permite debug
+IMPORTANTE DEBUGEAR

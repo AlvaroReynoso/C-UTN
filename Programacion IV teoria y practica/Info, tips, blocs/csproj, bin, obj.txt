@@ -1,0 +1,13 @@
+csproj: archivo de proyecto
+bin: se genera cuando se compila el programa
+debug dentro de bin: 
+obj: pedazos de archivos para creare el exe (no importa)
+
+
+DEBUG Y REALEASE
+
+Quizas nunca se use release
+
+DEBUGGER CORRE PARALELO AL EJECUTAR: .pdb 
+
+PARSED: Es cambiar o transformar de un formato a otro

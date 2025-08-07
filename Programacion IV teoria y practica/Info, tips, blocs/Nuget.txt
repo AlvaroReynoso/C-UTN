@@ -1,0 +1,7 @@
+Paquetes de librerias para .NET 
+
+Importante para cualquier proyecto, ver si funciona primero lo q necesito, seguro esta ,instalar la libreria y usar
+
+Entonces nuget ayuda a ver librerias y ver si son confiables
+
+ES UN REPO DE PAQUETES, LIBRERIAS

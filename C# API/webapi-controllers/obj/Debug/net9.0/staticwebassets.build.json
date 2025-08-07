@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "sQumObx3aV1Ba38XxUxRBPv0OtzKQf4x7V6E9IOSw2s=",
+  "Source": "webapi-controllers",
+  "BasePath": "_content/webapi-controllers",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
