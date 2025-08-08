@@ -1,0 +1,15 @@
+E:\UTN\4to Cuatrimestre\Programacion IV\C# Orientado a objetos\OrientadoAObjetos\bin\Debug\net9.0\OrientadoAObjetos.exe
+E:\UTN\4to Cuatrimestre\Programacion IV\C# Orientado a objetos\OrientadoAObjetos\bin\Debug\net9.0\OrientadoAObjetos.deps.json
+E:\UTN\4to Cuatrimestre\Programacion IV\C# Orientado a objetos\OrientadoAObjetos\bin\Debug\net9.0\OrientadoAObjetos.runtimeconfig.json
+E:\UTN\4to Cuatrimestre\Programacion IV\C# Orientado a objetos\OrientadoAObjetos\bin\Debug\net9.0\OrientadoAObjetos.dll
+E:\UTN\4to Cuatrimestre\Programacion IV\C# Orientado a objetos\OrientadoAObjetos\bin\Debug\net9.0\OrientadoAObjetos.pdb
+E:\UTN\4to Cuatrimestre\Programacion IV\C# Orientado a objetos\OrientadoAObjetos\obj\Debug\net9.0\OrientadoAObjetos.GeneratedMSBuildEditorConfig.editorconfig
+E:\UTN\4to Cuatrimestre\Programacion IV\C# Orientado a objetos\OrientadoAObjetos\obj\Debug\net9.0\OrientadoAObjetos.AssemblyInfoInputs.cache
+E:\UTN\4to Cuatrimestre\Programacion IV\C# Orientado a objetos\OrientadoAObjetos\obj\Debug\net9.0\OrientadoAObjetos.AssemblyInfo.cs
+E:\UTN\4to Cuatrimestre\Programacion IV\C# Orientado a objetos\OrientadoAObjetos\obj\Debug\net9.0\OrientadoAObjetos.csproj.CoreCompileInputs.cache
+E:\UTN\4to Cuatrimestre\Programacion IV\C# Orientado a objetos\OrientadoAObjetos\obj\Debug\net9.0\OrientadoAObjetos.sourcelink.json
+E:\UTN\4to Cuatrimestre\Programacion IV\C# Orientado a objetos\OrientadoAObjetos\obj\Debug\net9.0\OrientadoAObjetos.dll
+E:\UTN\4to Cuatrimestre\Programacion IV\C# Orientado a objetos\OrientadoAObjetos\obj\Debug\net9.0\refint\OrientadoAObjetos.dll
+E:\UTN\4to Cuatrimestre\Programacion IV\C# Orientado a objetos\OrientadoAObjetos\obj\Debug\net9.0\OrientadoAObjetos.pdb
+E:\UTN\4to Cuatrimestre\Programacion IV\C# Orientado a objetos\OrientadoAObjetos\obj\Debug\net9.0\OrientadoAObjetos.genruntimeconfig.cache
+E:\UTN\4to Cuatrimestre\Programacion IV\C# Orientado a objetos\OrientadoAObjetos\obj\Debug\net9.0\ref\OrientadoAObjetos.dll

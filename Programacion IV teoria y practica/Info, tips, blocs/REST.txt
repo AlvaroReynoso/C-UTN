@@ -1,0 +1,3 @@
+ es una interfaz de programación de aplicaciones que sigue los principios de diseño del estilo arquitectónico REST (Transferencia de Estado Representacional)
+
+Cumplir con las convinciones de verbos, representar bien cada req con el verbo que se necesite, luego se produce un response desde el servidor

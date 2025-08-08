@@ -34,3 +34,4 @@ E:\UTN\4to Cuatrimestre\Programacion IV\C# API\webapi-controllers\obj\Debug\net9
 E:\UTN\4to Cuatrimestre\Programacion IV\C# API\webapi-controllers\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
 E:\UTN\4to Cuatrimestre\Programacion IV\C# API\webapi-controllers\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 E:\UTN\4to Cuatrimestre\Programacion IV\C# API\webapi-controllers\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\UTN\4to Cuatrimestre\Programacion IV\C# API\webapi-controllers\obj\Debug\net9.0\webapi-controllers.sourcelink.json

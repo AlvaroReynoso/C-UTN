@@ -1,0 +1,1 @@
+Es un contrato que define un conjunto de métodos, propiedades, eventos e indexadores que una clase o estructura debe implementar. No se puede instanciar directamente, pero se puede utilizar para crear tipos polimórficos y lograr la herencia múltiple

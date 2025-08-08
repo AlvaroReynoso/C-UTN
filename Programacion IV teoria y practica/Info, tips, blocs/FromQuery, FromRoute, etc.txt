@@ -1,0 +1,5 @@
+FromQuery es despues de la url ? ej: http://localhost:5242/Ej4/3?num1=2
+
+FromBody: se pasa la informacion desde body
+
+FromRoute: se pasa por parametros en [HttpGet]
