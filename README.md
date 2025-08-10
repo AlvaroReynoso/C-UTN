@@ -2,5 +2,6 @@
 
 ### Practica en base a :
 #### - Repaso de logica general
+#### - Practica Programación Orientada a Objetos
 #### - Creación de controllers
 #### - WEB API .NET
