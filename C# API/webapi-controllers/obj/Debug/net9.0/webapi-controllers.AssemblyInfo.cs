@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("webapi-controllers")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+de88c0c3e316a0e2026e997ba7e1accd44f2d61d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6ce398882d2a0a373549ff70151d0e5608c00857")]
 [assembly: System.Reflection.AssemblyProductAttribute("webapi-controllers")]
 [assembly: System.Reflection.AssemblyTitleAttribute("webapi-controllers")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
