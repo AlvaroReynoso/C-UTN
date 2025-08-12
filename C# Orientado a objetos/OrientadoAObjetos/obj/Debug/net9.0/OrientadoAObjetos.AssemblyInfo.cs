@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OrientadoAObjetos")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+de88c0c3e316a0e2026e997ba7e1accd44f2d61d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7f2d7dae7a79e461de6e00daf9764377372abdbb")]
 [assembly: System.Reflection.AssemblyProductAttribute("OrientadoAObjetos")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OrientadoAObjetos")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
