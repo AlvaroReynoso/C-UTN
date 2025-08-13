@@ -1,4 +1,4 @@
-namespace Classes;
+namespace Core.Entities;
 
 public class BankAccount
 {
